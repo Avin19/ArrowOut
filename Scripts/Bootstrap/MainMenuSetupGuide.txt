@@ -1,0 +1,36 @@
+## Main Menu Setup Instructions
+
+### 1. Create Main Menu Scene
+- In Unity, create a new scene called "MainMenu"
+- Save it in Assets/Scenes/
+
+### 2. Set Up the Scene
+- Create an empty GameObject named "MainMenuManager"
+- Add the MainMenuManager script to it
+- Add a UIDocument component to the same GameObject
+- Leave the UIDocument's sourceAsset empty (the script will load it dynamically)
+
+### 3. Add to Build Settings
+- Go to File > Build Settings
+- Add both scenes to the build:
+  - Scene 0: MainMenu
+  - Scene 1: MainScene
+
+### 4. UI Assets Location
+Make sure these files are in Assets/Resources/:
+- MainMenuPanel.uxml
+- MainMenuPanel.uss
+- LevelSelectPanel.uxml
+- LevelSelectPanel.uss
+
+If they're in Assets/UI/, move them to Assets/Resources/
+
+### 5. Test
+- Play the MainMenu scene
+- You should see the main menu with buttons
+- Click "Play" to start Level 1
+- Click "Level Select" to choose a level
+- Click "Quit" to exit
+
+### 6. Game Flow
+MainMenu → Play/LevelSelect → MainScene → GameOver/Victory → MainMenu

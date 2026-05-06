@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="AdContinueOfferPanel.uss" />
+    <ui:VisualElement name="AdContinueRoot" class="panel-overlay">
+        <ui:VisualElement name="PanelContent" class="panel-content">
+            <ui:Label name="TitleLabel" text="Out of lives" class="panel-title" />
+            <ui:Label name="MessageLabel" text="Watch a short video to keep playing, or return to the main menu." class="panel-message" />
+            <ui:VisualElement name="StatsRow" class="stats-row">
+                <ui:Label name="LevelLabel" text="Level 1" class="stat-chip" />
+                <ui:Label name="ScoreLabel" text="Score · 0" class="stat-chip" />
+            </ui:VisualElement>
+            <ui:Button name="WatchAdButton" text="Watch ad to continue" class="panel-button panel-button-primary" />
+            <ui:Button name="MainMenuButton" text="Main menu" class="panel-button panel-button-secondary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

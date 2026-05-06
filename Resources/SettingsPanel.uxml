@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="SettingsPanel.uss" />
+    <ui:VisualElement name="SettingsPanelRoot" class="panel-overlay">
+        <ui:VisualElement name="PanelContent" class="panel-content panel-content-settings">
+            <ui:VisualElement name="HeaderRow" class="modal-header-row">
+                <ui:Label text="Settings" class="modal-header-title" />
+                <ui:Button name="CloseButton" text="✕" class="modal-close-button" />
+            </ui:VisualElement>
+            <ui:Label text="Audio" class="modal-section-label" />
+            <ui:VisualElement class="settings-row">
+                <ui:Label text="Music" class="settings-row-label" />
+                <ui:Toggle name="MusicToggle" value="true" class="settings-toggle" />
+            </ui:VisualElement>
+            <ui:VisualElement class="settings-row">
+                <ui:Label text="Sound effects" class="settings-row-label" />
+                <ui:Toggle name="SfxToggle" value="true" class="settings-toggle" />
+            </ui:VisualElement>
+            <ui:Label text="More options can hook into PlayerPrefs here later." class="modal-hint" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

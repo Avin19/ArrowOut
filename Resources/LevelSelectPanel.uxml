@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="LevelSelectPanel.uss" />
+    <ui:VisualElement name="LevelSelectRoot" class="menu-background">
+        <ui:VisualElement name="MenuContainer" class="menu-container">
+            <ui:VisualElement name="HeaderBlock" class="header-block">
+                <ui:VisualElement name="BrandAccent" class="brand-accent" />
+                <ui:Label name="TitleLabel" text="Levels" class="menu-title" />
+                <ui:Label name="SubtitleLabel" text="Pick a stage to play" class="menu-subtitle" />
+                <ui:VisualElement name="ProgressRow" class="progress-row">
+                    <ui:Label name="ProgressChip" text="Progress · 1 / 20" class="progress-chip" />
+                    <ui:Label name="ResumeChip" text="Continue · 1" class="resume-chip" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="ScrollChrome" class="scroll-chrome">
+                <ui:VisualElement name="ScrollInnerGlow" class="scroll-inner-glow" picking-mode="Ignore">
+                    <ui:Label name="GridHint" text="Unlocked stages glow · Locked stages unlock as you advance" class="grid-hint" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:ScrollView name="LevelScrollView" class="level-scroll">
+                    <ui:VisualElement name="LevelGrid" class="level-grid" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <ui:Button name="BackButton" text="←  Back to menu" class="back-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,13 @@
+1. Open MainScene.unity in Unity Editor.
+2. Create an empty GameObject named 'SceneBootstrap' and attach the SceneBootstrap.cs script to it.
+3. Create a GridBoard GameObject:
+   - Add the GridBoard.cs script (from Scripts/Grid) to it.
+   - Save as prefab in Assets/Prefabs/GridBoard.prefab.
+4. Create a HUD GameObject:
+   - Add a UIDocument component and assign Assets/UI/HUD.uxml.
+   - Add the HUDView.cs script (from Scripts/View).
+   - Save as prefab in Assets/Prefabs/HUD.prefab.
+5. In the SceneBootstrap GameObject, assign the GridBoard and HUD prefabs to the script fields.
+6. Save the scene.
+
+This ensures all required GameObjects and scripts are properly set up for runtime.

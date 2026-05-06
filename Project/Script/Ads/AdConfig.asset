@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60ae1ec840bc05948849a266f62d502c, type: 3}
+  m_Name: AdConfig
+  m_EditorClassIdentifier: Assembly-CSharp::AdConfig
+  bannerId: ca-app-pub-1779486678797596/3618241028
+  interstitialId: ca-app-pub-1779486678797596/3702001507
+  rewardedInterstitialId: ca-app-pub-1779486678797596/5608830766
+  rewardedId: ca-app-pub-1779486678797596/1441520894
+  nativeAdvancedId: ca-app-pub-1779486678797596/6103654784
+  appOpenId: ca-app-pub-1779486678797596/3379402023
+  testBannerId: ca-app-pub-3940256099942544/6300978111
+  testInterstitialId: ca-app-pub-3940256099942544/1033173712
+  testRewardedInterstitialId: ca-app-pub-3940256099942544/5354046379
+  testRewardedId: ca-app-pub-3940256099942544/5224354917
+  testNativeAdvancedId: ca-app-pub-3940256099942544/2247696110
+  testAppOpenId: ca-app-pub-3940256099942544/9257395921
+  enableGdprConsent: 0
+  requestConsentOnStartup: 0
+  loadBannerOnStart: 1
+  autoShowBanner: 0
+  bannerRetryInitialDelay: 30
+  bannerRetryMaxDelay: 300
+  interstitialEveryNEvents: 2
+  interstitialCooldownSeconds: 60
+  interstitialRetryDelaySeconds: 10
+  preloadRewarded: 1
+  rewardedRetryDelaySeconds: 5
+  preloadRewardedInterstitial: 1
+  rewardedInterstitialRetryDelaySeconds: 5
+  loadNativeOnStart: 0
+  nativeRetryDelaySeconds: 10
+  loadAppOpenOnStart: 1
+  appOpenRetryDelaySeconds: 10
+  appOpenMinIntervalSeconds: 30
+  useTestAds: 0

@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="GameOverPanel.uss" />
+    <ui:VisualElement name="GameOverPanelRoot" class="panel-overlay">
+        <ui:VisualElement name="PanelContent" class="panel-content">
+            <ui:Label name="TitleLabel" text="GAME OVER" class="panel-title" />
+            <ui:Label name="MessageLabel" text="You ran out of lives!" class="panel-message" />
+            <ui:VisualElement name="StatsContainer" class="stats-container">
+                <ui:Label name="FinalScoreLabel" text="Final Score: 0" class="stat-label" />
+                <ui:Label name="LevelReachedLabel" text="Level Reached: 1" class="stat-label" />
+            </ui:VisualElement>
+            <ui:Button name="RestartButton" text="Try again" class="panel-button panel-button-primary" />
+            <ui:Button name="MainMenuButton" text="Main menu" class="panel-button panel-button-secondary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,515 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: LevelDataAsset
+  m_EditorClassIdentifier: Assembly-CSharp:ArrowPuzzle.Model:LevelDataAsset
+  levels:
+  - levelNumber: 1
+    gridSize: 5
+    arrowDensity: 0.83
+    lives: 5
+    targetScore: 100
+  - levelNumber: 2
+    gridSize: 5
+    arrowDensity: 0.85
+    lives: 5
+    targetScore: 200
+  - levelNumber: 3
+    gridSize: 5
+    arrowDensity: 0.87
+    lives: 5
+    targetScore: 300
+  - levelNumber: 4
+    gridSize: 5
+    arrowDensity: 0.89
+    lives: 5
+    targetScore: 400
+  - levelNumber: 5
+    gridSize: 6
+    arrowDensity: 0.9
+    lives: 5
+    targetScore: 500
+  - levelNumber: 6
+    gridSize: 6
+    arrowDensity: 0.9
+    lives: 5
+    targetScore: 600
+  - levelNumber: 7
+    gridSize: 6
+    arrowDensity: 0.9
+    lives: 5
+    targetScore: 700
+  - levelNumber: 8
+    gridSize: 6
+    arrowDensity: 0.9
+    lives: 5
+    targetScore: 800
+  - levelNumber: 9
+    gridSize: 6
+    arrowDensity: 0.9
+    lives: 5
+    targetScore: 900
+  - levelNumber: 10
+    gridSize: 7
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1000
+  - levelNumber: 11
+    gridSize: 7
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1100
+  - levelNumber: 12
+    gridSize: 7
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1200
+  - levelNumber: 13
+    gridSize: 7
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1300
+  - levelNumber: 14
+    gridSize: 7
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1400
+  - levelNumber: 15
+    gridSize: 8
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1500
+  - levelNumber: 16
+    gridSize: 8
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1600
+  - levelNumber: 17
+    gridSize: 8
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1700
+  - levelNumber: 18
+    gridSize: 8
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1800
+  - levelNumber: 19
+    gridSize: 8
+    arrowDensity: 0.9
+    lives: 4
+    targetScore: 1900
+  - levelNumber: 20
+    gridSize: 9
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2000
+  - levelNumber: 21
+    gridSize: 9
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2100
+  - levelNumber: 22
+    gridSize: 9
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2200
+  - levelNumber: 23
+    gridSize: 9
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2300
+  - levelNumber: 24
+    gridSize: 9
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2400
+  - levelNumber: 25
+    gridSize: 10
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2500
+  - levelNumber: 26
+    gridSize: 10
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2600
+  - levelNumber: 27
+    gridSize: 10
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2700
+  - levelNumber: 28
+    gridSize: 10
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2800
+  - levelNumber: 29
+    gridSize: 10
+    arrowDensity: 0.9
+    lives: 3
+    targetScore: 2900
+  - levelNumber: 30
+    gridSize: 11
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3000
+  - levelNumber: 31
+    gridSize: 11
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3100
+  - levelNumber: 32
+    gridSize: 11
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3200
+  - levelNumber: 33
+    gridSize: 11
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3300
+  - levelNumber: 34
+    gridSize: 11
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3400
+  - levelNumber: 35
+    gridSize: 12
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3500
+  - levelNumber: 36
+    gridSize: 12
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3600
+  - levelNumber: 37
+    gridSize: 12
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3700
+  - levelNumber: 38
+    gridSize: 12
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3800
+  - levelNumber: 39
+    gridSize: 12
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 3900
+  - levelNumber: 40
+    gridSize: 13
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4000
+  - levelNumber: 41
+    gridSize: 13
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4100
+  - levelNumber: 42
+    gridSize: 13
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4200
+  - levelNumber: 43
+    gridSize: 13
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4300
+  - levelNumber: 44
+    gridSize: 13
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4400
+  - levelNumber: 45
+    gridSize: 14
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4500
+  - levelNumber: 46
+    gridSize: 14
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4600
+  - levelNumber: 47
+    gridSize: 14
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4700
+  - levelNumber: 48
+    gridSize: 14
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4800
+  - levelNumber: 49
+    gridSize: 14
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 4900
+  - levelNumber: 50
+    gridSize: 15
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5000
+  - levelNumber: 51
+    gridSize: 15
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5100
+  - levelNumber: 52
+    gridSize: 15
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5200
+  - levelNumber: 53
+    gridSize: 15
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5300
+  - levelNumber: 54
+    gridSize: 15
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5400
+  - levelNumber: 55
+    gridSize: 16
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5500
+  - levelNumber: 56
+    gridSize: 16
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5600
+  - levelNumber: 57
+    gridSize: 16
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5700
+  - levelNumber: 58
+    gridSize: 16
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5800
+  - levelNumber: 59
+    gridSize: 16
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 5900
+  - levelNumber: 60
+    gridSize: 17
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6000
+  - levelNumber: 61
+    gridSize: 17
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6100
+  - levelNumber: 62
+    gridSize: 17
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6200
+  - levelNumber: 63
+    gridSize: 17
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6300
+  - levelNumber: 64
+    gridSize: 17
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6400
+  - levelNumber: 65
+    gridSize: 18
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6500
+  - levelNumber: 66
+    gridSize: 18
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6600
+  - levelNumber: 67
+    gridSize: 18
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6700
+  - levelNumber: 68
+    gridSize: 18
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6800
+  - levelNumber: 69
+    gridSize: 18
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 6900
+  - levelNumber: 70
+    gridSize: 19
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7000
+  - levelNumber: 71
+    gridSize: 19
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7100
+  - levelNumber: 72
+    gridSize: 19
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7200
+  - levelNumber: 73
+    gridSize: 19
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7300
+  - levelNumber: 74
+    gridSize: 19
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7400
+  - levelNumber: 75
+    gridSize: 20
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7500
+  - levelNumber: 76
+    gridSize: 20
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7600
+  - levelNumber: 77
+    gridSize: 20
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7700
+  - levelNumber: 78
+    gridSize: 20
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7800
+  - levelNumber: 79
+    gridSize: 20
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 7900
+  - levelNumber: 80
+    gridSize: 21
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8000
+  - levelNumber: 81
+    gridSize: 21
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8100
+  - levelNumber: 82
+    gridSize: 21
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8200
+  - levelNumber: 83
+    gridSize: 21
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8300
+  - levelNumber: 84
+    gridSize: 21
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8400
+  - levelNumber: 85
+    gridSize: 22
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8500
+  - levelNumber: 86
+    gridSize: 22
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8600
+  - levelNumber: 87
+    gridSize: 22
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8700
+  - levelNumber: 88
+    gridSize: 22
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8800
+  - levelNumber: 89
+    gridSize: 22
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 8900
+  - levelNumber: 90
+    gridSize: 23
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9000
+  - levelNumber: 91
+    gridSize: 23
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9100
+  - levelNumber: 92
+    gridSize: 23
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9200
+  - levelNumber: 93
+    gridSize: 23
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9300
+  - levelNumber: 94
+    gridSize: 23
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9400
+  - levelNumber: 95
+    gridSize: 24
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9500
+  - levelNumber: 96
+    gridSize: 24
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9600
+  - levelNumber: 97
+    gridSize: 24
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9700
+  - levelNumber: 98
+    gridSize: 24
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9800
+  - levelNumber: 99
+    gridSize: 24
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 9900
+  - levelNumber: 100
+    gridSize: 25
+    arrowDensity: 0.9
+    lives: 2
+    targetScore: 10000

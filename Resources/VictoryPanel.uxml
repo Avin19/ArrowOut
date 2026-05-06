@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="VictoryPanel.uss" />
+    <ui:VisualElement name="VictoryPanelRoot" class="panel-overlay">
+        <ui:VisualElement name="PanelContent" class="panel-content">
+            <ui:Label name="TitleLabel" text="VICTORY!" class="panel-title" />
+            <ui:Label name="MessageLabel" text="All arrows solved!" class="panel-message" />
+            <ui:VisualElement name="StatsContainer" class="stats-container">
+                <ui:Label name="FinalScoreLabel" text="Score: 0" class="stat-label" />
+                <ui:Label name="RemainingLivesLabel" text="Lives Remaining: 5" class="stat-label" />
+                <ui:Label name="TimeLabel" text="Time: 00:00" class="stat-label" />
+            </ui:VisualElement>
+            <ui:Button name="NextLevelButton" text="Next level" class="panel-button panel-button-primary" />
+            <ui:Button name="MainMenuButton" text="Main menu" class="panel-button panel-button-secondary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

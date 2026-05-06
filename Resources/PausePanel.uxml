@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="PausePanel.uss" />
+    <ui:VisualElement name="PausePanelRoot" class="panel-overlay">
+        <ui:VisualElement name="PanelContent" class="panel-content panel-content-pause">
+            <ui:VisualElement name="HeaderRow" class="modal-header-row">
+                <ui:Label text="Paused" class="modal-header-title" />
+                <ui:Button name="CloseButton" text="✕" class="modal-close-button" />
+            </ui:VisualElement>
+            <ui:Label text="Take a break — the board waits here." class="modal-message" />
+            <ui:Button name="ResumeButton" text="Resume" class="panel-button panel-button-primary" />
+            <ui:Button name="WatchAdButton" text="Watch ad · +1 life" class="panel-button panel-button-ad" />
+            <ui:Button name="MainMenuButton" text="Main menu" class="panel-button panel-button-secondary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
